@@ -3,7 +3,7 @@
 A small e-commerce catalogue built on the [DummyJSON products API](https://dummyjson.com/docs/products):
 a filterable, paginated product listing and a product detail page.
 
-**Demo:** _add deployed URL here_
+**Demo:** [_add deployed URL here_](https://e-commerce-demo-pi-ebon.vercel.app/products)
 
 ## Features
 
